@@ -1,5 +1,5 @@
 {
-  "revision": "dbc72aba07463d0fa61f5767079969983d7cd80f",
+  "revision": "3b638b55da25c985a89e9e00fe124030dea87eab",
   "source": "https://github.com/v2fly/domain-list-community",
   "services": [
     {
@@ -25,11 +25,15 @@
         "openai.com",
         "openai.com.cdn.cloudflare.net",
         "openai.org",
+        "openaimerge.com",
+        "searchgpt.com",
         "sora.com",
         "turn.livekit.cloud"
       ],
       "exactDomains": [
         "browser-intake-datadoghq.com",
+        "o207216.ingest.sentry.io",
+        "o207216.ingest.us.sentry.io",
         "o33249.ingest.sentry.io",
         "o33249.ingest.us.sentry.io",
         "openai.qualtrics.com",
@@ -40,7 +44,7 @@
         "openaicomproductionae4b.blob.core.windows.net",
         "production-openaicom-storage.azureedge.net"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/openai",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/openai",
       "omittedRules": 1
     },
     {
@@ -107,7 +111,7 @@
         "notebooklm.googleapis.com",
         "webchannel-alkalimakersuite-pa.clients6.google.com"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/google-gemini",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/google-gemini",
       "omittedRules": 0
     },
     {
@@ -145,7 +149,7 @@
         "o1158394.ingest.us.sentry.io",
         "servd-anthropic-website.b-cdn.net"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/anthropic",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/anthropic",
       "omittedRules": 0
     },
     {
@@ -167,7 +171,7 @@
         "ppl-ai-file-upload.s3.amazonaws.com",
         "pplx-res.cloudinary.com"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/perplexity",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/perplexity",
       "omittedRules": 0
     },
     {
@@ -188,7 +192,7 @@
         "x.ai"
       ],
       "exactDomains": [],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/xai",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/xai",
       "omittedRules": 0
     },
     {
@@ -206,7 +210,7 @@
         "deepseeksvc.com"
       ],
       "exactDomains": [],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/deepseek",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/deepseek",
       "omittedRules": 0
     },
     {
@@ -251,7 +255,7 @@
         "discord-attachments-uploads-prd.storage.googleapis.com",
         "hammerandchisel.ssl.zendesk.com"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/discord",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/discord",
       "omittedRules": 0
     },
     {
@@ -288,7 +292,7 @@
         "usercontent.dev"
       ],
       "exactDomains": [],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/telegram",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/telegram",
       "omittedRules": 0
     },
     {
@@ -315,7 +319,7 @@
         "whatsappbrand.com"
       ],
       "exactDomains": [],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/whatsapp",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/whatsapp",
       "omittedRules": 0
     },
     {
@@ -339,7 +343,7 @@
         "whispersystems.org"
       ],
       "exactDomains": [],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/signal",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/signal",
       "omittedRules": 0
     },
     {
@@ -534,7 +538,7 @@
       "exactDomains": [
         "yt3.googleusercontent.com"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/youtube",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/youtube",
       "omittedRules": 0
     },
     {
@@ -586,7 +590,7 @@
         "ds0h3roq6wcgc.cloudfront.net",
         "dykkng5hnh52u.cloudfront.net"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/twitch",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/twitch",
       "omittedRules": 0
     },
     {
@@ -643,7 +647,7 @@
         "roovza.launches.appsflyersdk.com",
         "roovza.skadsdk.appsflyersdk.com"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/tiktok",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/tiktok",
       "omittedRules": 0
     },
     {
@@ -733,7 +737,7 @@
         "wwwinstagram.com"
       ],
       "exactDomains": [],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/instagram",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/instagram",
       "omittedRules": 0
     },
     {
@@ -778,7 +782,7 @@
         "spotify.map.fastly.net",
         "spotify.map.fastlylb.net"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/spotify",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/spotify",
       "omittedRules": 0
     },
     {
@@ -818,7 +822,7 @@
         "x.com"
       ],
       "exactDomains": [],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/twitter",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/twitter",
       "omittedRules": 0
     },
     {
@@ -846,7 +850,7 @@
         "redditstatus.com"
       ],
       "exactDomains": [],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/reddit",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/reddit",
       "omittedRules": 0
     },
     {
@@ -929,7 +933,7 @@
         "productionresultssa8.blob.core.windows.net",
         "productionresultssa9.blob.core.windows.net"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/github",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/github",
       "omittedRules": 0
     },
     {
@@ -1007,9 +1011,9 @@
         "steamvideo-a.akamaihd.net",
         "xz.pphimalayanrt.com"
       ],
-      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/steam",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/steam",
       "omittedRules": 0
     }
   ],
-  "updatedAt": "2026-12-04T04:26:15Z"
+  "updatedAt": "2026-12-05T12:05:47Z"
 }
